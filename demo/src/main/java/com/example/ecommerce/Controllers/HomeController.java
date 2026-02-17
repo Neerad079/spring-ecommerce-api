@@ -1,4 +1,4 @@
-package com.example.ecommerce;
+package com.example.ecommerce.Controllers;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
